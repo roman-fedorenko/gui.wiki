@@ -1,5 +1,3 @@
-# Universal Design guidelines
-
 Universal design (often inclusive design) refers to broad-spectrum ideas meant to produce buildings, products and environments that are inherently accessible to older people, people without disabilities, and people with disabilities.
 
 <https://en.wikipedia.org/wiki/Universal_design>
